@@ -2,7 +2,7 @@
   max-width: 1280px;
   margin: 0 auto;
   padding: 2rem;
-  text-align: center;
+  /* text-align: center; */
 }
 
 .logo {
@@ -17,7 +17,25 @@
 .logo.react:hover {
   filter: drop-shadow(0 0 2em #61dafbaa);
 }
-
+.title {
+  font-size: 3em;
+  font-weight: bold;
+}
+.input {
+  height: 40px;
+  width: 250px;
+}
+.todo-item {
+  background-color: #d3e9d3;
+  padding: 5px;
+}
+.delete {
+  margin-left: 45%;
+  height: 38px;
+  width: 55px;
+  padding: 0px;
+  background: #e56767;
+}
 @keyframes logo-spin {
   from {
     transform: rotate(0deg);
@@ -39,4 +57,18 @@
 
 .read-the-docs {
   color: #888;
+}
+.todo-list {
+  margin-top: 10px;
+}
+.todo-item {
+  background-color: #d3e9d3;
+}
+.add {
+  background: #87d4fabd;
+  margin-left: 15px;
+}
+.checkbox {
+  float: left;
+  margin: 15px;
 }
